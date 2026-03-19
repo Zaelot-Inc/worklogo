@@ -1,0 +1,23 @@
+{
+  "name": "worklog-bot",
+  "version": "1.0.0",
+  "description": "Resumen diario a Slack para Harvest",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "node --loader ts-node/esm index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@slack/webhook": "^7.0.6",
+    "axios": "^1.13.1",
+    "dayjs": "^1.11.18",
+    "dotenv": "^17.2.3",
+    "googleapis": "^166.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
